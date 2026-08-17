@@ -1,0 +1,23 @@
+{
+    "name": "MinhaApi - Dev Container",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": ".."
+    },
+    
+    "forwardPorts": [
+        9090
+    ],
+    
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-dotnettools.csdevkit",
+                "ms-azuretools.vscode-docker",
+                "ms-kubernetes-tools.vscode-kubernetes-tools",
+                "formulahendry.dotnet"
+                
+            ]
+        }
+    }
+}

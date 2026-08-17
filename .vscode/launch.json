@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET - Executar",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/estudo-docker/bin/Debug/net10.0/estudo-docker.dll",
+            "cwd": "${workspaceFolder}/estudo-docker",
+            "stopAtEntry": false,
+            
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:9090"
+            },
+
+            "preLaunchTask": "Build"
+        }
+    ]
+}
